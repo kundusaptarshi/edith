@@ -1,0 +1,2 @@
+# edith
+Code Standard Checker
